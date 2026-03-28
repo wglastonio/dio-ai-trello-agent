@@ -1,0 +1,13 @@
+# Virtual environment
+.envdioagent/
+
+# Environment variables (API keys & tokens)
+.env
+
+# ADK session data
+.adk/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
